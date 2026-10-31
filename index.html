@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Good Company Labs</title>
-<meta name="description" content="Good companies. Good company. A consulting and software holding company.">
+<meta name="description" content="Good Company Labs builds software for families, including Buildable Kids.">
 <meta property="og:title" content="Good Company Labs">
 <meta property="og:description" content="Good companies. Good company.">
 <meta property="og:type" content="website">
@@ -25,7 +25,13 @@ h1 span{display:block;white-space:nowrap}
 @keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
 #b{opacity:0;transition:opacity 1.6s ease}
 #b.in{opacity:1}
-footer{position:fixed;bottom:30px;left:0;right:0;text-align:center;font-family:'Inter Tight',system-ui,sans-serif;font-size:12px;letter-spacing:.06em;z-index:1}
+footer{position:fixed;bottom:26px;left:0;right:0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;padding:0 16px;text-align:center;font-family:'Inter Tight',system-ui,sans-serif;font-size:12px;letter-spacing:.06em;color:#7C8798;z-index:1}
+nav{position:fixed;top:0;left:0;right:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:22px 32px;font-family:'Inter Tight',system-ui,sans-serif;font-size:12px;letter-spacing:.06em}
+nav .mark{font-family:'Fraunces',Georgia,serif;font-size:17px;letter-spacing:0;color:#DCE2E8;text-decoration:none}
+nav .links a{color:#DCE2E8;text-decoration:none;margin-left:28px;padding-bottom:3px;border-bottom:1px solid transparent;transition:border-color .3s}
+nav .links a:hover{border-color:#DCE2E8}
+.what{margin-top:28px;font-family:'Inter Tight',system-ui,sans-serif;font-size:15px;letter-spacing:.02em;color:#7C8798}
+@media (max-width:600px){nav{padding:18px 16px}nav .links a{margin-left:16px}footer{font-size:11px;bottom:18px}}
 footer a{color:#7C8798;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px;transition:color .3s}
 footer a:hover{color:#DCE2E8}
 footer a:focus-visible{outline:2px solid #DCE2E8;outline-offset:4px}
@@ -34,10 +40,12 @@ footer a:focus-visible{outline:2px solid #DCE2E8;outline-offset:4px}
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
+<nav><a class="mark" href="/">Good Company Labs</a><span class="links"><a href="/buildable/">Buildable Kids</a><a href="mailto:hello@goodcompanylabs.com">Contact</a></span></nav>
 <main>
 <h1><span id="a">good companies.</span><span id="b">good company.</span></h1>
+<p class="what">We build software for families.</p>
 </main>
-<footer><a href="mailto:hello@goodcompanylabs.com">say hello</a></footer>
+<footer><span>Good Company Labs LLC</span><span>6320 Topanga Canyon Blvd #1630, Woodland Hills, CA 91367</span><a href="mailto:hello@goodcompanylabs.com">hello@goodcompanylabs.com</a><span>&copy; 2026</span></footer>
 <script>
 setTimeout(function(){document.getElementById('b').className='in'},620);
 (() => {
@@ -64,7 +72,7 @@ setTimeout(function(){document.getElementById('b').className='in'},620);
     let dx = (x - W / 2) / (Math.min(W * 0.42, 560));
     let dy = (y - H / 2) / 150;
     const dHead = Math.sqrt(dx * dx + dy * dy);
-    dx = (x - W / 2) / 150;
+    dx = (x - W / 2) / (W * 0.5);
     dy = (y - (H - 45)) / 70;
     const dFoot = Math.sqrt(dx * dx + dy * dy);
     const d = Math.min(dHead, dFoot);
