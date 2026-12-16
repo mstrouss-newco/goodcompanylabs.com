@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Meet the Society</title>
+<meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Poppins:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;background:#ffeef5;color:#1c0710;font:400 16px/1.45 Poppins,"Segoe UI",sans-serif;display:grid;place-items:center;padding:24px}
+form{width:100%;max-width:380px}h1{font:500 clamp(46px,14vw,64px)/.95 "Bodoni Moda",Didot,Georgia,serif;letter-spacing:-.02em;margin:0 0 30px}h1 em{color:#ff217c;font-weight:400}
+label{display:block;font-weight:500;margin-bottom:8px}input,button{width:100%;height:54px;border-radius:27px;font:500 17px Poppins,sans-serif}input{border:1.5px solid #1c0710;background:#fff;color:inherit;padding:0 22px}button{margin-top:12px;border:0;background:#1c0710;color:#fff;font-weight:600;cursor:pointer}button:hover{background:#c2004f}button:disabled{opacity:.6}:focus-visible{outline:2px solid #c2004f;outline-offset:3px}p{min-height:24px;margin:14px 0 0;color:#a30042;font-weight:500}
+</style></head><body><form><h1>Meet the <em>Society</em></h1><label for="p">Passcode</label><input id="p" type="password" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" required autofocus><button>Open</button><p role="alert"></p></form>
+<script>{
+const API='https://gcl-tss-gate.vercel.app/api/open',F=document.querySelector('form'),P=document.getElementById('p'),B=F.querySelector('button'),M=F.querySelector('p'),S={get(){try{return sessionStorage.getItem('tss')}catch(e){}},set(v){try{v?sessionStorage.setItem('tss',v):sessionStorage.removeItem('tss')}catch(e){}}};
+async function open(hex){const b=await(await fetch('page.bin')).arrayBuffer(),k=await crypto.subtle.importKey('raw',Uint8Array.from(hex.match(/../g),x=>parseInt(x,16)),'AES-GCM',false,['decrypt']),z=await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},k,b.slice(12)),h=await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('gzip'))).text();S.set(hex);document.open();document.write(h);document.close()}
+F.onsubmit=async e=>{e.preventDefault();M.textContent='';B.disabled=true;B.textContent='Opening';try{const r=await fetch(API,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({code:P.value})});if(r.ok){await open((await r.json()).key);return}M.textContent=r.status==429?'Too many tries. Wait a few minutes and try again.':'That passcode is not right.';P.select()}catch(x){M.textContent='Something went wrong. Check your connection and try again.'}B.disabled=false;B.textContent='Open'};
+if(S.get())open(S.get()).catch(()=>S.set());
+}</script></body></html>
