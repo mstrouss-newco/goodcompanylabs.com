@@ -89,11 +89,8 @@ h2{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:clamp(34px,4.2
 .m p{font-size:15.5px;color:var(--plum2)}
 
 /* learn */
-.learn{display:grid;grid-template-columns:.8fr 1.2fr;gap:16px}
-.learn .stack{display:grid;grid-template-rows:1fr 1fr;gap:16px}
-.learn .g{min-height:240px}
-.learn .g.tallv{min-height:496px;background:#FBF6EE}
-.learn .g.tallv video{object-fit:contain}
+.learn{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.learn .g{aspect-ratio:4/3}
 .teach{margin-top:16px;border:1px solid var(--line);border-radius:18px;padding:28px 30px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
 .teach h3{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:26px}
 .teach p{color:var(--mute);font-size:16px;max-width:560px;margin-top:4px}
@@ -150,8 +147,6 @@ footer a{color:var(--mute)}
   .m h3{font-size:19px}
   .band{margin-top:84px;padding:80px 0}
   .learn{grid-template-columns:1fr}
-  .learn .g.tallv{min-height:300px}
-  .learn .g{min-height:180px}
   .trust{grid-template-columns:1fr}
   .trust div,.trust div+div{padding:24px 0 0;border-left:none}
   .story{grid-template-columns:1fr;gap:36px}
@@ -181,24 +176,24 @@ footer a{color:var(--mute)}
   </div>
   <div class="wall rv" aria-hidden="true">
     <div class="col a">
-      <div class="tile"><video data-src="home-art/0a7891bf8dc1903c369e0c46f1291b15"></video></div>
-      <div class="tile"><video data-src="try/m/24540c58ab26e088222dd51e082f5c63"></video></div>
-      <div class="tile"><video data-src="home-art/tennis-coast"></video></div>
-      <div class="tile"><video data-src="try/m/tb-cannon2"></video></div>
-      <div class="tile"><video data-src="home-art/0a7891bf8dc1903c369e0c46f1291b15"></video></div>
-      <div class="tile"><video data-src="try/m/24540c58ab26e088222dd51e082f5c63"></video></div>
-      <div class="tile"><video data-src="home-art/tennis-coast"></video></div>
-      <div class="tile"><video data-src="try/m/tb-cannon2"></video></div>
+      <div class="tile"><video data-src="try/m/ng-goblin" poster="https://www.buildablekids.com/try/m/ng-goblin.webp"></video></div>
+      <div class="tile"><video data-src="try/m/ng-kart" poster="https://www.buildablekids.com/try/m/ng-kart.webp"></video></div>
+      <div class="tile"><video data-src="try/m/ng-barrel-night" poster="https://www.buildablekids.com/try/m/ng-barrel-night.webp"></video></div>
+      <div class="tile"><video data-src="try/m/ng-rock" poster="https://www.buildablekids.com/try/m/ng-rock.webp"></video></div>
+      <div class="tile"><video data-src="try/m/ng-goblin" poster="https://www.buildablekids.com/try/m/ng-goblin.webp"></video></div>
+      <div class="tile"><video data-src="try/m/ng-kart" poster="https://www.buildablekids.com/try/m/ng-kart.webp"></video></div>
+      <div class="tile"><video data-src="try/m/ng-barrel-night" poster="https://www.buildablekids.com/try/m/ng-barrel-night.webp"></video></div>
+      <div class="tile"><video data-src="try/m/ng-rock" poster="https://www.buildablekids.com/try/m/ng-rock.webp"></video></div>
     </div>
     <div class="col b">
-      <div class="tile"><video data-src="try/m/abc5225192571471d1a7ad0e7cc43c0f"></video></div>
-      <div class="tile"><video data-src="try/m/b86df488128dde8f31f501bca11d73de"></video></div>
-      <div class="tile"><video data-src="home-art/c571f6a7f5a5ff2c6c37d218b22b3bf7"></video></div>
-      <div class="tile"><video data-src="try/m/lg-mathracer"></video></div>
-      <div class="tile"><video data-src="try/m/abc5225192571471d1a7ad0e7cc43c0f"></video></div>
-      <div class="tile"><video data-src="try/m/b86df488128dde8f31f501bca11d73de"></video></div>
-      <div class="tile"><video data-src="home-art/c571f6a7f5a5ff2c6c37d218b22b3bf7"></video></div>
-      <div class="tile"><video data-src="try/m/lg-mathracer"></video></div>
+      <div class="tile"><video data-src="try/m/ng-lawn" poster="https://www.buildablekids.com/try/m/ng-lawn.webp"></video></div>
+      <div class="tile"><video data-src="try/m/ng-barrel" poster="https://www.buildablekids.com/try/m/ng-barrel.webp"></video></div>
+      <div class="tile"><video data-src="try/m/ng-skydive" poster="https://www.buildablekids.com/try/m/ng-skydive.webp"></video></div>
+      <div class="tile"><video data-src="try/m/ng-glowants" poster="https://www.buildablekids.com/try/m/ng-glowants.webp"></video></div>
+      <div class="tile"><video data-src="try/m/ng-lawn" poster="https://www.buildablekids.com/try/m/ng-lawn.webp"></video></div>
+      <div class="tile"><video data-src="try/m/ng-barrel" poster="https://www.buildablekids.com/try/m/ng-barrel.webp"></video></div>
+      <div class="tile"><video data-src="try/m/ng-skydive" poster="https://www.buildablekids.com/try/m/ng-skydive.webp"></video></div>
+      <div class="tile"><video data-src="try/m/ng-glowants" poster="https://www.buildablekids.com/try/m/ng-glowants.webp"></video></div>
     </div>
   </div>
 </header>
@@ -207,14 +202,18 @@ footer a{color:var(--mute)}
 <section id="play">
   <div class="head rv">
     <div><div class="kick">Play</div><h2>Real games they'll ask to play.</h2></div>
-    <p>Building, flying, puzzles and board games, made for little hands on a tablet. Every game is free.</p>
+    <p>Blow up goblin forts, race karts, jump out of planes. Every clip here is real play, and every game is free.</p>
   </div>
   <div class="games rv">
-    <a class="g big" href="https://www.buildablekids.com"><video data-src="home-art/bcbce4b66fac59634f5d48a985d2720f"></video><span>Build a tower full of tiny neighbors</span></a>
-    <a class="g" href="https://www.buildablekids.com"><video data-src="try/m/24540c58ab26e088222dd51e082f5c63"></video><span>Fly between islands</span></a>
-    <a class="g" href="https://www.buildablekids.com"><video data-src="home-art/e8b167159d7624e969b09fc23be9e99e"></video><span>Launch and knock it down</span></a>
-    <a class="g" href="https://www.buildablekids.com"><video data-src="home-art/c571f6a7f5a5ff2c6c37d218b22b3bf7"></video><span>Chess</span></a>
-    <a class="g" href="https://www.buildablekids.com"><video data-src="home-art/026ae0650aaf440bdb9cd37774278f68"></video><span>Four in a row</span></a>
+    <a class="g big" href="https://www.buildablekids.com/app/goblinboom"><video data-src="try/m/ng-goblin" poster="https://www.buildablekids.com/try/m/ng-goblin.webp"></video><span>Goblin Go Boom</span></a>
+    <a class="g" href="https://www.buildablekids.com/app/barrelblast"><video data-src="try/m/ng-barrel" poster="https://www.buildablekids.com/try/m/ng-barrel.webp"></video><span>Barrel Blast</span></a>
+    <a class="g" href="https://www.buildablekids.com/app/hoverkart"><video data-src="try/m/ng-kart" poster="https://www.buildablekids.com/try/m/ng-kart.webp"></video><span>Comet Kart</span></a>
+    <a class="g" href="https://www.buildablekids.com/app/skydive"><video data-src="try/m/ng-skydive" poster="https://www.buildablekids.com/try/m/ng-skydive.webp"></video><span>Sky Dive</span></a>
+    <a class="g" href="https://www.buildablekids.com/app/lawncrew"><video data-src="try/m/ng-lawn" poster="https://www.buildablekids.com/try/m/ng-lawn.webp"></video><span>Lawn Crew</span></a>
+    <a class="g" href="https://www.buildablekids.com/app/rockstage"><video data-src="try/m/ng-rock" poster="https://www.buildablekids.com/try/m/ng-rock.webp"></video><span>Rock Stage</span></a>
+    <a class="g" href="https://www.buildablekids.com/app/glowants"><video data-src="try/m/ng-glowants" poster="https://www.buildablekids.com/try/m/ng-glowants.webp"></video><span>Glow Ants</span></a>
+    <a class="g" href="https://www.buildablekids.com/app/hovercraft"><video data-src="try/m/ng-hover" poster="https://www.buildablekids.com/try/m/ng-hover.webp"></video><span>Hovercraft</span></a>
+    <a class="g" href="https://www.buildablekids.com/app/towertown"><video data-src="home-art/bcbce4b66fac59634f5d48a985d2720f" poster="https://www.buildablekids.com/home-art/f8dc0445f4b840fa2007ff1460da2ecd.jpg"></video><span>Tower Town</span></a>
   </div>
 </section>
 
@@ -225,10 +224,10 @@ footer a{color:var(--mute)}
     <p>Your kid picks the hero, the world and the title. A few taps later it's theirs to play, hear or read at bedtime.</p>
   </div>
   <div class="makes rv">
-    <a class="m" href="https://www.buildablekids.com/try/remix"><div class="pic"><video data-src="home-art/0a7891bf8dc1903c369e0c46f1291b15"></video></div><h3>Their own game</h3><p>Start from a game they love, then change the hero, the world and the rules.</p></a>
-    <a class="m" href="https://www.buildablekids.com/try/songs"><div class="pic"><video data-src="home-art/song-v2"></video></div><h3>A song about them</h3><p>Their name and favorite thing in a real song, with its own album cover.</p></a>
-    <a class="m" href="https://www.buildablekids.com/try/stories"><div class="pic"><video data-src="home-art/book-v2"></video></div><h3>Their own picture book</h3><p>They choose the hero. Every page is illustrated and read aloud.</p></a>
-    <a class="m" href="https://www.buildablekids.com/try/bedtime"><div class="pic"><video data-src="home-art/bed-v2"></video></div><h3>Tonight's bedtime story</h3><p>A calm story starring your kid, read in a soft voice.</p></a>
+    <a class="m" href="https://www.buildablekids.com/try/remix"><div class="pic"><video data-src="home-art/0a7891bf8dc1903c369e0c46f1291b15" poster="https://www.buildablekids.com/home-art/remix-v2.jpg"></video></div><h3>Their own game</h3><p>Start from a game they love, then change the hero, the world and the rules.</p></a>
+    <a class="m" href="https://www.buildablekids.com/try/songs"><div class="pic"><video data-src="home-art/song-v2" poster="https://www.buildablekids.com/home-art/song-v2.jpg"></video></div><h3>A song about them</h3><p>Their name and favorite thing in a real song, with its own album cover.</p></a>
+    <a class="m" href="https://www.buildablekids.com/try/stories"><div class="pic"><video data-src="home-art/book-v2" poster="https://www.buildablekids.com/home-art/book-v2.jpg"></video></div><h3>Their own picture book</h3><p>They choose the hero. Every page is illustrated and read aloud.</p></a>
+    <a class="m" href="https://www.buildablekids.com/try/bedtime"><div class="pic"><video data-src="home-art/bed-v2" poster="https://www.buildablekids.com/home-art/bed-v2.jpg"></video></div><h3>Tonight's bedtime story</h3><p>A calm story starring your kid, read in a soft voice.</p></a>
   </div>
 </section>
 </div>
@@ -239,11 +238,9 @@ footer a{color:var(--mute)}
     <div><p>Math, reading, typing and science by grade, kindergarten to 5th. You see what they practiced each week.</p><a class="more" href="https://www.buildablekids.com/try/learn">See the learning games</a></div>
   </div>
   <div class="learn rv">
-    <a class="g tallv" href="https://www.buildablekids.com/try/learn"><video data-src="home-art/25c1a76ca110e75d7b0df6cb9a9f9d0b"></video><span>Beat the clock on math facts</span></a>
-    <div class="stack">
-      <a class="g" href="https://www.buildablekids.com/try/learn"><video data-src="try/m/tb-cannon2"></video><span>Answer to knock the tower down</span></a>
-      <a class="g" href="https://www.buildablekids.com/try/learn"><video data-src="try/m/lg-typing"></video><span>Learn to type, one key at a time</span></a>
-    </div>
+    <a class="g" href="https://www.buildablekids.com/app/wordbuilder"><video data-src="try/m/lg-wordbuilder" poster="https://www.buildablekids.com/try/m/lg-wordbuilder.webp"></video><span>Word Builder</span></a>
+    <a class="g" href="https://www.buildablekids.com/app/mathcannon"><video data-src="try/m/tb-cannon2" poster="https://www.buildablekids.com/try/m/tb-cannon2.webp"></video><span>Math Cannon</span></a>
+    <a class="g" href="https://www.buildablekids.com/app/typing"><video data-src="try/m/lg-typing" poster="https://www.buildablekids.com/try/m/lg-typing.webp"></video><span>Typing</span></a>
   </div>
   <div class="teach rv">
     <div><h3>Teachers: put your lesson inside.</h3><p>Add this week's spelling words or math facts. Kids practice them, then earn a turn in the games they ask for.</p></div>
@@ -265,7 +262,7 @@ footer a{color:var(--mute)}
 
 <section>
   <div class="story">
-    <div class="shot rv"><video data-src="home-art/6f747dc100053d0772349226a73fe66d"></video></div>
+    <div class="shot rv"><video data-src="try/m/ng-croc" poster="https://www.buildablekids.com/try/m/ng-croc.webp"></video></div>
     <div class="rv">
       <div class="kick">How it started</div>
       <blockquote>My son Jackson was sick and miserable at Urgent Care. I opened my laptop and said, "Let's make a game." He wanted <b>chicken nuggets versus crocodiles.</b> That was the first one.</blockquote>
